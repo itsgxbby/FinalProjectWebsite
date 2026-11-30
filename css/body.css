@@ -1,0 +1,255 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(rgba(10, 12, 20, 0.7), rgba(10, 12, 20, 0.88)),
+        url(../image/background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #f1f1f1;
+    text-align: center;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+    gap: 24px;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 40px;
+    background: rgba(255, 255, 255, 0.06);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.logo img {
+    width: 42px;
+    display: block;
+}
+
+header p {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+nav {
+    margin-left: auto;
+}
+
+nav a {
+    white-space: nowrap;
+    margin-left: 24px;
+    color: #ddd;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    color: #5cb85c;
+}
+
+h1 {
+    width: 100%;
+    margin: 0;
+}
+
+h1:nth-of-type(1) {
+    margin-top: 50px;
+    font-size: 3rem;
+    letter-spacing: 1px;
+}
+
+h1:nth-of-type(2) {
+    margin-top: 30px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #fff;
+}
+
+h2 {
+    width: 100%;
+    margin: 30px 0 0;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #fff;
+}
+
+body > h3 {
+    width: 100%;
+    margin: 10px 0 0;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+#newmsg {
+    width: 100%;
+    margin: 0;
+    color: #aaa;
+}
+
+#inquiryMsg {
+    width: 100%;
+    margin: 0;
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+}
+
+.services, .about, .contact-info, form {
+    padding: 28px 20px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+}
+
+.services {
+    width: 250px;
+    cursor: pointer;
+}
+
+.services:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: #5cb85c;
+}
+
+.about {
+    width: 90%;
+    max-width: 520px;
+}
+
+.about h2 {
+    margin: 0 0 10px;
+    color: #5cb85c;
+}
+
+.about p {
+    margin: 0;
+    color: #b5b5b5;
+}
+
+.about img {
+    width: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.contact-info {
+    width: 90%;
+    max-width: 450px;
+}
+
+.contact-info h3 {
+    margin: 0 0 12px;
+    color: #fff;
+}
+
+.contact-info p {
+    margin: 0 0 8px;
+    color: #b5b5b5;
+}
+
+iframe {
+    display: block;
+    width: 90%;
+    max-width: 600px;
+    height: 350px;
+    margin-bottom: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 14px;
+    background: rgba(0, 0, 0, 0.35);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #999;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #5cb85c;
+}
+
+select option {
+    background: #1e1e1e;
+    color: #fff;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+#counter {
+    margin: -6px 0 14px;
+    text-align: right;
+    font-size: 0.85rem;
+    color: #999;
+}
+
+button {
+    padding: 14px;
+    background: #5cb85c;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4cae4c;
+}
+
+img {
+    max-width: 100%;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    h1:nth-of-type(1) {
+        font-size: 2rem;
+    }
+}
